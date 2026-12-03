@@ -1,8 +1,8 @@
 # Neon Circuit GP — a 3-lap top-down racing game
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Node 22](https://img.shields.io/badge/node-22%2B-brightgreen)](https://nodejs.org)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/gptdouyin/makefun-racing-game-20261203/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/gptdouyin/makefun-racing-game-20261203/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 Entry for [make.fun best racing game bounty](https://make.fun/bounty/best-racing-game-20261202-2000).
 
